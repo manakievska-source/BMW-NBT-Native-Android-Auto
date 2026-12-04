@@ -40,7 +40,7 @@ This repository contains **installer releases only** (see *Releases*), a descrip
 | Android Auto announcements, notifications and Google Assistant replies **no longer interrupt the radio**: they play over it and the radio continues right after | ✅ works |
 | **"Hey Google" from the steering wheel**: long press on the voice button starts the Google Assistant, a short press is still BMW voice control | ✅ works |
 | Back to Android Auto by itself after park sensors (PDC) / reverse gear | ✅ works |
-| Android Auto navigation in the instrument cluster | ⚠️ started, not complete yet |
+| Android Auto navigation in the instrument cluster | ✅ works |
 | **CarPlay without any extra dongle or hardware**: the iPhone plugs straight into the NBT's own USB port | ✅ ready and released on website. |
 
 Tested phones: Samsung Galaxy A20e, S20, S26.
